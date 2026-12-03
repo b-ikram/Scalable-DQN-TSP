@@ -1,0 +1,7 @@
+gymnasium>=0.29,<2.0
+torch>=2.2
+numpy>=1.26
+matplotlib>=3.8
+pandas>=2.1
+scipy>=1.11
+tqdm>=4.66

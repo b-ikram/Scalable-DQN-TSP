@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/datasets/*.npz
+results/models/*.pt
+results/logs/*.csv
+results/logs/*.json
+results/report_assets/*.png
+results/report_assets/*.csv
+results/report_assets/*.md
