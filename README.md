@@ -97,3 +97,7 @@ python -m unittest discover -s tests -v
 
 Les tests vérifient la reproductibilité, le calcul d'une tournée fermée,
 les actions invalides, les tailles de sortie des modèles et l'heuristique.
+
+## Additional baseline DQN implementation
+
+A separate, tested fixed-size DQN and action-masked DQN comparison is available in [baseline_dqn_project](baseline_dqn_project/README.md). It includes a Gymnasium TSP environment, Nearest Neighbor reference, fixed-seed experiments, tests, and generated results. Run its commands from that folder.

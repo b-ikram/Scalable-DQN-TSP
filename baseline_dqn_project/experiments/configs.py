@@ -1,0 +1,10 @@
+"""Central experiment defaults; CLI flags can override these values."""
+CITY_SIZES = (10, 20, 50)
+SEEDS = (7, 17, 27)
+TRAIN_EPISODES = 100
+EVAL_INSTANCES = 20
+HIDDEN_DIM = 256
+LEARNING_RATE = 1e-3
+BATCH_SIZE = 64
+REPLAY_CAPACITY = 50_000
+TARGET_UPDATE = 250

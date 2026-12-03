@@ -1,0 +1,4 @@
+num_cities,model,mean_distance,distance_std,mean_reward,training_seconds,trainable_parameters,evaluation_seconds,invalid_action_rate,completion_rate
+10,baseline_dqn,4.812016909942031,,-14.570223092660308,1.2437728999939281,78858.0,0.02047740001580678,0.6,0.2
+10,masked_dqn,5.231001684814691,,-5.231001684814691,0.436472400004277,78858.0,0.01115659999777563,0.0,1.0
+10,nearest_neighbor,3.2279055540672594,,-3.2279055540672594,0.0,0.0,0.0,0.0,1.0
