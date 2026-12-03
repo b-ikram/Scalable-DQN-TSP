@@ -42,6 +42,7 @@ python -m pip install -r requirements.txt
 python scripts/generate_datasets.py
 python scripts/train_all.py
 python scripts/generate_report_assets.py
+typst compile results/report_assets/rapport.typ results/report_assets/rapport.pdf
 ```
 
 Les graines globales (Python, NumPy et PyTorch), les graines Gymnasium de chaque
@@ -88,6 +89,11 @@ le nombre de clients.
 Les distances des tournées inachevées reçoivent une pénalité de 10 unités par
 client restant ; le taux de réussite est également fourni afin de distinguer
 les solutions valides des épisodes interrompus.
+
+Le rapport Typst utilise le modèle `clean-esi` version 0.1.0, téléchargé par
+Typst lors de la première compilation. Remplacez les champs « À compléter »
+et les noms des auteurs dans `results/report_assets/rapport.typ` avant la
+remise finale.
 
 ## Tests
 
