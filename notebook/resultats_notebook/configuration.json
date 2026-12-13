@@ -1,0 +1,55 @@
+{
+  "mode": "standard",
+  "tailles": [
+    10,
+    20,
+    50
+  ],
+  "graines": [
+    11,
+    23,
+    37
+  ],
+  "budgets": {
+    "10": 20000,
+    "20": 35000,
+    "50": 60000
+  },
+  "n_test": 100,
+  "n_validation": 24,
+  "params": {
+    "gamma": 1.0,
+    "lr": 0.0005,
+    "tau": 0.01,
+    "batch": 64,
+    "capacity": 30000,
+    "warmup": 500,
+    "learn_every": 4,
+    "eps_min": 0.05
+  },
+  "methodes": {
+    "DQN classique": [
+      false,
+      false
+    ],
+    "DQN masqué": [
+      true,
+      false
+    ],
+    "DQN masqué partagé": [
+      true,
+      true
+    ],
+    "DQN partagé géométrique": [
+      true,
+      true
+    ]
+  },
+  "versions": {
+    "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "gymnasium": "1.2.3"
+  },
+  "origine": "exécution du notebook autonome"
+}
